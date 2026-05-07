@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday🌻</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Happy Birthday Bebb 🎉</h1>
+        <p>Wish you are having a very Special day so far</p>
+        <button onclick="showMessage()">Click for a surprise 💌</button>
+        <p id="hiddenMessage"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
